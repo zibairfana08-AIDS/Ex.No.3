@@ -19,7 +19,7 @@ Preceding Question Prompting → Helps students understand "why" modulation is n
 Missing Word Prompting → Suitable for recall-based practice or fill-in-the-blank style exam questions.
 
 
-# 1. Straightforward Prompts
+### 1. Straightforward Prompts
 
 Prompt 1: 👉 "Define modulation in one sentence." 
 Response: Modulation is the process of varying a carrier signal to transmit information efficiently.
