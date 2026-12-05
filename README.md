@@ -19,7 +19,7 @@ Preceding Question Prompting → Helps students understand "why" modulation is n
 Missing Word Prompting → Suitable for recall-based practice or fill-in-the-blank style exam questions.
 
 
-1. Straightforward Prompts
+# 1. Straightforward Prompts
 
 Prompt 1: 👉 "Define modulation in one sentence." 
 Response: Modulation is the process of varying a carrier signal to transmit information efficiently.
@@ -27,7 +27,7 @@ Response: Modulation is the process of varying a carrier signal to transmit info
 Prompt 2: 👉 "List three modulation techniques used in satellite communication for multimedia signals." 
 Response: The three commonly used modulation techniques are Amplitude Modulation (AM), Frequency Modulation (FM), and Quadrature Phase Shift Keying (QPSK).
 
-2. Tabular Format Prompting
+### 2. Tabular Format Prompting
 
 Prompt 1: 👉 "Provide a table comparing AM, FM, and QPSK modulation techniques in terms of signal quality, bandwidth, and application."
 
@@ -49,7 +49,7 @@ Better noise immunity	More prone to phase errors
 Suitable for multimedia signals	Needs higher bandwidth than simpler modulations
 
 
-3. Preceding Question Prompting
+### 3. Preceding Question Prompting
 
 Prompt 1: 👉 "Why is modulation necessary in satellite communication? Explain how QPSK helps in multimedia transmission." 
 
@@ -63,7 +63,7 @@ FM provides better quality because it is less sensitive to amplitude noise and i
 This makes FM more suitable for audio and video broadcasting over satellites.
 
 
-4. Missing Word Prompting
+### 4. Missing Word Prompting
 
 Prompt 1: 👉 "In satellite communication, modulation is used to improve ____."
 Response: Transmission efficiency.
